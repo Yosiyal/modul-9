@@ -1,0 +1,6 @@
+package modul9_tutorial;
+
+public interface Shape {
+    double getArea();
+    double getPerimeter();
+}
